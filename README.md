@@ -1,2 +1,5 @@
 # onyx-kit
-Lightweight PHP utilities and helpers (onyx-kit)
+
+Lightweight `PHP` utilities maintained by @shaniasantoso26.
+
+- Focus: Breaks things on staging so production stays quiet.
